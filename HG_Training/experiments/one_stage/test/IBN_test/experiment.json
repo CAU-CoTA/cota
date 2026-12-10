@@ -1,7 +1,7 @@
 {
   "stage": "one_stage",
   "model": {
-    "package": "../../../../models/one_stage/HG_4_IBN",
+    "package": "../../../../models/one_stage/IBN",
     "config": "model.json"
   },
   "loss": {

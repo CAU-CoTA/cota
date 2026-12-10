@@ -1,7 +1,7 @@
 {
   "stage": "one_stage",
   "model": {
-    "package": "../../../models/clean/HG_6.1",
+    "package": "../../../models/clean/attention",
     "config": "model.json"
   },
   "loss": {

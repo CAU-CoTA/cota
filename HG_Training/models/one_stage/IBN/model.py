@@ -5,7 +5,7 @@ from .configuration import ModelConfig, QuantizerConfig
 from .layers import Encoder, VectorQuantizer, Decoder
 
 class HeatmapGenerator(nn.Module):
-    """HG_4 VQ heatmap generator with IBN (partial InstanceNorm) after the two stem stride convs."""
+    """clean_baseline VQ heatmap generator with IBN (partial InstanceNorm) after the two stem stride convs."""
     def __init__(self, config=None, quantizer=None):
         super().__init__()
         self.config = config or ModelConfig()

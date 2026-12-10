@@ -1,7 +1,7 @@
 {
   "stage": "one_stage",
   "model": {
-    "package": "../../../../models/clean/HG_4",
+    "package": "../../../../models/clean/clean_baseline",
     "config": "model.json"
   },
   "loss": {

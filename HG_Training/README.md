@@ -55,9 +55,9 @@ python export.py --checkpoint results/best.pt --output deployment
 
 ```text
 experiments/<방식>/<실험>/   실험 설정 JSON
-models/clean/               clean 모델 패키지 (HG_4, HG_6.1)
+models/clean/               clean 모델 패키지 (clean_baseline, attention)
 models/degraded/            복구 모델 패키지 (messenger, code_transformer, finetune)
-models/one_stage/           one-stage 전용 모델 패키지 (HG_4_IBN, HG_4_LCN, hrnet_w32, segformer_b1, stacked_hourglass)
+models/one_stage/           one-stage 전용 모델 패키지 (IBN, LCN, hrnet_w32, segformer_b1, stacked_hourglass)
 losses/                     loss 패키지
 targets/                    GT heatmap 생성
 augment_config/             증강 구현
@@ -75,7 +75,7 @@ post_training/              평가·export 노트북과 그 실행 코드
 ```json
 {
   "stage": "one_stage",
-  "model": {"package": "../../../models/clean/HG_4", "config": "model.json"},
+  "model": {"package": "../../../models/clean/clean_baseline", "config": "model.json"},
   "loss": {"package": "../../../losses/heatmap_vq", "config": "loss.json"},
   "target": {"source": "../../../targets/heatmap_1.py", "config": "target.json"},
   "preprocessing": "preprocessing.json",

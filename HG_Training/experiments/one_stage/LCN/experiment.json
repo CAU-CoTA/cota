@@ -1,7 +1,7 @@
 {
   "stage": "one_stage",
   "model": {
-    "package": "../../../models/one_stage/HG_4_LCN",
+    "package": "../../../models/one_stage/LCN",
     "config": "model.json"
   },
   "loss": {

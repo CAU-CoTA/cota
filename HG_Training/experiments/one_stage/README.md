@@ -10,10 +10,10 @@ experiment_dir = project / 'experiments/one_stage/finetune'
 
 ## 실험
 
-- `finetune`: `models/clean/HG_4` 구조를 처음부터 학습한다. clean 가중치는 쓰지 않는다.
-- `IBN`: stem의 stride conv 2개 뒤에 IBN(일부 채널 InstanceNorm, ratio 0.5)을 넣는다. `models/one_stage/HG_4_IBN`.
-- `attention`: 32×32 latent에 self-attention 1블록을 넣는다. `models/clean/HG_6.1` 구조를 쓴다.
-- `LCN`: 입력에 local contrast normalization을 적용한다. `models/one_stage/HG_4_LCN`.
+- `finetune`: `models/clean/clean_baseline` 구조를 처음부터 학습한다. clean 가중치는 쓰지 않는다.
+- `IBN`: stem의 stride conv 2개 뒤에 IBN(일부 채널 InstanceNorm, ratio 0.5)을 넣는다. `models/one_stage/IBN`.
+- `attention`: 32×32 latent에 self-attention 1블록을 넣는다. `models/clean/attention`.
+- `LCN`: 입력에 local contrast normalization을 적용한다. `models/one_stage/LCN`.
 - `consistency`: 모델은 `finetune`과 같고, 입력 페이지와 원본 페이지의 heatmap 사이에 JSD consistency loss를 더한다. `losses/heatmap_vq_consistency`, `training/strategies/one_stage_consistency.py`.
 - `hrnet_w32`, `segformer_b1`, `stacked_hourglass`: 비교용 모델. `models/one_stage/` 아래의 같은 이름 패키지를 쓴다.
 
