@@ -1,0 +1,8 @@
+{
+  "source": "../../../../augment_config/augmentation_1.py",
+  "parameters": {},
+  "resources": [
+    "background_dir"
+  ],
+  "val_seed": 0
+}

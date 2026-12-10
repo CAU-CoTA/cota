@@ -1,0 +1,5 @@
+opencv-python-headless>=4.8
+scipy>=1.10
+matplotlib
+filelock
+ocrodeg @ https://github.com/NVlabs/ocrodeg/archive/21109cb4ea0ff90306658e904a3a7b36c1e4f6b7.zip

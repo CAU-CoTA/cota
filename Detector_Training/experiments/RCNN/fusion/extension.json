@@ -1,0 +1,22 @@
+{
+  "builder": "fusion.detector:FusedDetector",
+  "parameters": {
+    "heatmap_loader": "fusion.hg_checkpoint:load",
+    "feature_channels": [
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "feature_fusion": {
+      "builder": "fusion.film:HeatmapFiLM",
+      "parameters": {
+        "hidden_channels": 32
+      }
+    }
+  },
+  "paths": {
+    "checkpoint": "hg_checkpoint"
+  }
+}

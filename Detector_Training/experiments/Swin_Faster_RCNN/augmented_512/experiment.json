@@ -1,0 +1,16 @@
+{
+  "stage": "augmented_512",
+  "model": "model.json",
+  "initialization": "initialization.json",
+  "data": "data.json",
+  "input": "input.json",
+  "target": "target.json",
+  "loss": "loss.json",
+  "strategy": "strategy.json",
+  "evaluation": "evaluation.json",
+  "augmentation": "augmentation.json",
+  "requirements": [
+    "../../../requirements.txt",
+    "../../../requirements/augmentation_1.txt"
+  ]
+}

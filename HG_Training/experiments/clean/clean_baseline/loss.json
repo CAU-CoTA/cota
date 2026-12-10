@@ -1,0 +1,6 @@
+{
+  "heatmap_weight": 1.0,
+  "vq_weight": 1.0,
+  "codebook_weight": 1.0,
+  "commitment_beta": 0.25
+}

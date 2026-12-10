@@ -1,0 +1,10 @@
+{
+  "builder": "datasets.publaynet_zip:configure_data",
+  "classes": [
+    "text",
+    "title",
+    "list",
+    "table",
+    "figure"
+  ]
+}

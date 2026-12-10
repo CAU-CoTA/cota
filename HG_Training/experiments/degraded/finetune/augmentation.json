@@ -1,0 +1,6 @@
+{
+  "source": "../../../augment_config/augmix.py",
+  "parameters": {"prob": 1.0, "severity": 3, "width": 3, "depth": -1, "alpha": 1.0},
+  "resources": [],
+  "val_seed": 0
+}

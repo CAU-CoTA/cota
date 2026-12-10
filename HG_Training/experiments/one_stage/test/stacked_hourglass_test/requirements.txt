@@ -1,0 +1,1 @@
+pytorch-stacked-hourglass==1.0.0a9

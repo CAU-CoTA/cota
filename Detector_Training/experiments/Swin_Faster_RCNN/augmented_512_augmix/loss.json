@@ -1,0 +1,11 @@
+{
+  "builder": "losses.faster_rcnn:NativeTerms",
+  "parameters": {
+    "weights": {
+      "loss_objectness": 1,
+      "loss_rpn_box_reg": 1,
+      "loss_classifier": 1,
+      "loss_box_reg": 1
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "degraded",
+  "model": {
+    "package": "../../../models/degraded/code_transformer",
+    "config": "model.json"
+  },
+  "loss": {
+    "package": "../../../losses/code_distill",
+    "config": "loss.json"
+  },
+  "preprocessing": "inherit_clean_checkpoint",
+  "target": "inherit_clean_checkpoint",
+  "augmentation": "augmentation.json",
+  "evaluation": {
+    "source": "../../../evaluation/heatmap.py",
+    "config": "evaluation.json"
+  },
+  "strategy": "../../../training/strategies/degraded_distill.py"
+}

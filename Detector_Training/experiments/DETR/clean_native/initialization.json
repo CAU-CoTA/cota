@@ -1,0 +1,20 @@
+{
+  "builder": "weight_readers.initialization:official",
+  "loader": "weight_readers.deformable_detr:load",
+  "source": "https://download.openmmlab.com/mmdetection/v3.0/deformable_detr/deformable-detr_r50_16xb2-50e_coco/deformable-detr_r50_16xb2-50e_coco_20221029_210934-6bc7d21b.pth",
+  "catalog": "https://github.com/open-mmlab/mmdetection/blob/v3.3.0/configs/deformable_detr/metafile.yml",
+  "sha256_prefix": "6bc7d21b",
+  "reset_prefixes": [
+    "bbox_head.cls_branches."
+  ],
+  "source_layers": {
+    "encoder": [
+      0,
+      5
+    ],
+    "decoder": [
+      0,
+      5
+    ]
+  }
+}

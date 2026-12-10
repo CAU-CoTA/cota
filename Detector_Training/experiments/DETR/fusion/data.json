@@ -1,0 +1,11 @@
+{
+  "builder": "datasets.publaynet_zip:configure_data",
+  "classes": [
+    "text",
+    "title",
+    "list",
+    "table",
+    "figure"
+  ],
+  "keep_source_page": true
+}

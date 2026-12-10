@@ -1,0 +1,21 @@
+{
+  "model": {
+    "package": "../../../models/clean/HG_4",
+    "config": "model.json"
+  },
+  "loss": {
+    "package": "../../../losses/heatmap_vq",
+    "config": "loss.json"
+  },
+  "target": {
+    "source": "../../../targets/heatmap_1.py",
+    "config": "target.json"
+  },
+  "preprocessing": "preprocessing.json",
+  "evaluation": {
+    "source": "../../../evaluation/heatmap.py",
+    "config": "evaluation.json"
+  },
+  "strategy": "../../../training/strategies/clean.py",
+  "stage": "clean"
+}

@@ -1,0 +1,15 @@
+{
+  "builder": "datasets.transforms:resize_page",
+  "parameters": {
+    "canvas": [
+      512,
+      512
+    ],
+    "fill": 255,
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "resample": "bilinear"
+  }
+}

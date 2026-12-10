@@ -1,0 +1,10 @@
+{
+  "builder": "datasets.evaluation:CocoBoxes",
+  "parameters": {
+    "metrics": [
+      "bbox_AP"
+    ]
+  },
+  "monitor": "bbox_AP",
+  "mode": "max"
+}

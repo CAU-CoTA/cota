@@ -1,0 +1,19 @@
+{
+  "stage": "degraded",
+  "model": {
+    "package": "../../../models/degraded/finetune",
+    "config": "model.json"
+  },
+  "loss": {
+    "package": "../../../losses/heatmap_vq",
+    "config": "loss.json"
+  },
+  "preprocessing": "inherit_clean_checkpoint",
+  "target": "inherit_clean_checkpoint",
+  "augmentation": "augmentation.json",
+  "evaluation": {
+    "source": "../../../evaluation/heatmap.py",
+    "config": "evaluation.json"
+  },
+  "strategy": "../../../training/strategies/degraded.py"
+}

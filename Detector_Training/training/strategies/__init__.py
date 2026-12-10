@@ -1,0 +1,1 @@
+"""Replaceable detector optimization strategies."""

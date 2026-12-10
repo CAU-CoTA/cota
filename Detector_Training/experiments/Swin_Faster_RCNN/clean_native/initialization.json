@@ -1,0 +1,9 @@
+{
+  "builder": "weight_readers.initialization:official",
+  "loader": "weight_readers.swin_faster_rcnn:load",
+  "source": "https://github.com/IDEA-Research/detrex-storage/releases/download/v0.1.1/dino_swin_tiny_224_4scale_12ep.pth",
+  "sha256": "64aac5b950902e4cbe9dd973a4c9d40b0f3b21d839b7ef0c6a389ed51a43ea6c",
+  "catalog": "https://github.com/IDEA-Research/detrex/tree/main/projects/dino",
+  "rcnn_weights": "COCO_V1",
+  "rcnn_catalog": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.detection.fasterrcnn_resnet50_fpn.html"
+}

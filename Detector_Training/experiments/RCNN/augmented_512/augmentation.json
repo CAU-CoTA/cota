@@ -1,0 +1,10 @@
+{
+  "source": "../../../augment_config/augmentation_1.py",
+  "parameters": {
+    "prob": 0.4,
+    "degree": 3
+  },
+  "resources": [
+    "background_dir"
+  ]
+}

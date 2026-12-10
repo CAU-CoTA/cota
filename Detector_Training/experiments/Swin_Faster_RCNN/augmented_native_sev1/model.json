@@ -1,0 +1,33 @@
+{
+  "id": "Swin_Faster_RCNN",
+  "builder": "detectors.swin_faster_rcnn:Detector",
+  "parameters": {
+    "max_detections": 100,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pad_divisor": 32,
+    "fpn_channels": 64,
+    "box_head_width": 256,
+    "anchor_sizes": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "roi_samples": 128,
+    "proposals": {
+      "pre_train": 600,
+      "post_train": 300,
+      "pre_test": 400,
+      "post_test": 200
+    }
+  }
+}

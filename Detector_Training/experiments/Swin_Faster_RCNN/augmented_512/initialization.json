@@ -1,0 +1,4 @@
+{
+  "builder": "weight_readers.initialization:parent",
+  "stage": "clean_512"
+}

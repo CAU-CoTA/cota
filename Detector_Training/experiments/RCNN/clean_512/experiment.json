@@ -1,0 +1,14 @@
+{
+  "stage": "clean_512",
+  "model": "model.json",
+  "initialization": "initialization.json",
+  "data": "data.json",
+  "input": "input.json",
+  "target": "target.json",
+  "loss": "loss.json",
+  "strategy": "strategy.json",
+  "evaluation": "evaluation.json",
+  "requirements": [
+    "../../../requirements.txt"
+  ]
+}

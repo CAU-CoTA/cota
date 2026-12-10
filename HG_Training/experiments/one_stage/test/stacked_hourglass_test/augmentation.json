@@ -1,0 +1,7 @@
+{
+  "source": "../../../../augment_config/augmentation_1.py",
+  "dataset_cache": "datasets.page_variants",
+  "parameters": {"prob": 0.5, "degree": 3},
+  "resources": ["background_dir"],
+  "val_seed": 0
+}

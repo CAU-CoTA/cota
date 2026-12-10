@@ -1,0 +1,11 @@
+{
+  "metrics": [
+    "heatmap_mse",
+    "heatmap_nonzero_mse",
+    "zero_baseline_mse",
+    "channel_mse",
+    "codebook_usage"
+  ],
+  "monitor": "heatmap_mse",
+  "mode": "min"
+}

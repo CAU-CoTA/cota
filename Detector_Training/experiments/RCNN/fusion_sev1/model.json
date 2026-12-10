@@ -1,0 +1,27 @@
+{
+  "id": "RCNN",
+  "builder": "detectors.faster_rcnn:Detector",
+  "parameters": {
+    "max_detections": 100,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pad_divisor": 32,
+    "trainable_layers": 3,
+    "backbone_blocks": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "fpn_channels": 128,
+    "box_head_width": 512
+  }
+}

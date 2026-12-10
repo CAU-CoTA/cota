@@ -1,0 +1,3 @@
+{
+  "builder": "training.strategies.supervised:Supervised"
+}

@@ -1,0 +1,6 @@
+{
+  "builder": "weight_readers.initialization:official",
+  "loader": "weight_readers.rcnn:load",
+  "weights": "COCO_V1",
+  "catalog": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.detection.fasterrcnn_resnet50_fpn.html"
+}

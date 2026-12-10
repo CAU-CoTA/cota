@@ -1,0 +1,6 @@
+{
+  "heatmap_weight": 50.0,
+  "code_loss_weight": 1.0,
+  "regular_code_weight": 1.0,
+  "messenger_code_weight": 1.0
+}

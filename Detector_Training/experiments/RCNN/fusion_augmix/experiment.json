@@ -1,0 +1,16 @@
+{
+  "stage": "fusion",
+  "model": "model.json",
+  "initialization": "initialization.json",
+  "data": "data.json",
+  "input": "input.json",
+  "target": "target.json",
+  "loss": "loss.json",
+  "strategy": "strategy.json",
+  "evaluation": "evaluation.json",
+  "extension": "extension.json",
+  "augmentation": "augmentation.json",
+  "requirements": [
+    "../../../requirements.txt"
+  ]
+}

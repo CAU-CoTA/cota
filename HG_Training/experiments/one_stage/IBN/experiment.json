@@ -1,0 +1,22 @@
+{
+  "stage": "one_stage",
+  "model": {
+    "package": "../../../models/one_stage/HG_4_IBN",
+    "config": "model.json"
+  },
+  "loss": {
+    "package": "../../../losses/heatmap_vq",
+    "config": "loss.json"
+  },
+  "target": {
+    "source": "../../../targets/heatmap_1.py",
+    "config": "target.json"
+  },
+  "preprocessing": "preprocessing.json",
+  "evaluation": {
+    "source": "../../../evaluation/heatmap.py",
+    "config": "evaluation.json"
+  },
+  "strategy": "../../../training/strategies/one_stage.py",
+  "augmentation": "augmentation.json"
+}

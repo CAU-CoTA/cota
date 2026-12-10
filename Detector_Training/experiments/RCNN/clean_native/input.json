@@ -1,0 +1,10 @@
+{
+  "builder": "datasets.transforms:resize_page",
+  "parameters": {
+    "scale": [
+      1333,
+      800
+    ],
+    "resample": "bilinear"
+  }
+}

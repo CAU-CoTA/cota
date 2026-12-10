@@ -1,0 +1,17 @@
+{
+  "builder": "losses.set_prediction:DecoderLoss",
+  "parameters": {
+    "weights": {
+      "classification": 2,
+      "l1": 5,
+      "giou": 2
+    },
+    "matching_costs": {
+      "classification": 2,
+      "l1": 5,
+      "giou": 2
+    },
+    "focal_alpha": 0.25,
+    "focal_gamma": 2
+  }
+}

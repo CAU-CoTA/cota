@@ -1,0 +1,3 @@
+{
+  "builder": "targets.coco:boxes_and_labels"
+}
