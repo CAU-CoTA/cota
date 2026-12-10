@@ -1,6 +1,6 @@
 # HG_Training
 
-문서 페이지에서 레이아웃 경계 heatmap을 예측하는 Heatmap Generator(HG)를 학습, 평가, export하는 코드다. 모델과 loss 구현은 역할별 폴더에 두고, 실험마다 JSON으로 조합을 고른다.
+문서 페이지에서 레이아웃 경계 heatmap을 예측하는 Heatmap Generator의 학습, 평가, export 코드다.
 
 ## 학습 방식
 
@@ -23,14 +23,12 @@ pip install -r requirements.txt
 
 ## 실행
 
-노트북을 열어 경로를 지정하고 위에서부터 실행한다.
-
 - `train_clean.ipynb`, `train_degraded.ipynb`, `train_one_stage.ipynb`: 학습과 재개. epoch마다 검증을 함께 수행한다.
-- `post_training/evaluate.ipynb`: 체크포인트 하나를 여러 테스트 ZIP으로 평가한다. 테스트 이미지에는 증강을 적용하지 않는다.
+- `post_training/evaluate.ipynb`: 체크포인트 하나를 여러 테스트 ZIP으로 평가한다.
 - `post_training/export.ipynb`: 체크포인트에서 배포용 모델 패키지를 꺼낸다.
 - `convert_results.ipynb`: 이전 형식의 결과 폴더를 현재 체크포인트 형식으로 바꾼다.
 
-학습 노트북에서 정하는 값은 다음과 같다.
+### 학습 노트북의 설정 항목
 
 - `experiment_dir`: 실험 폴더.
 - `train_zip`, `val_zip`: 학습·검증 ZIP. 한 ZIP에 함께 있으면 `val_zip = train_zip`.
@@ -62,7 +60,7 @@ models/degraded/            복구 모델 패키지 (messenger, code_transformer
 models/one_stage/           one-stage 전용 모델 패키지 (HG_4_IBN, HG_4_LCN, hrnet_w32, segformer_b1, stacked_hourglass)
 losses/                     loss 패키지
 targets/                    GT heatmap 생성
-augment_config/             증강 구현 (AugMix, RoDLA 왜곡)
+augment_config/             증강 구현
 datasets/                   샘플 구성, 원본 이미지와 증강의 결합, 증강 캐시
 training/                   공통 Trainer, 실험 로더, 학습 전략
 evaluation/                 지표 계산과 테스트 평가
@@ -118,7 +116,7 @@ COCO 주석과 페이지 이미지를 담은 ZIP 또는 폴더를 읽는다. 주
 
 ## 결과와 재개
 
-`results_root`에 다음 파일이 생긴다.
+`results_root`에 생성되는 파일:
 
 - `config.json`, `execution.json`: 확정된 실험 구성과 실행 설정.
 - `metrics.csv`: epoch별 학습·검증 지표.
